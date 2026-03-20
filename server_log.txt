@@ -1,0 +1,208 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator GaussianNB from version 1.8.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/keras/src/layers/convolutional/base_conv.py:113: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/keras/src/optimizers/base_optimizer.py:86: UserWarning: Argument `decay` is no longer supported and will be ignored.
+  warnings.warn(
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+WARNING:absl:Error in loading the saved optimizer state. As a result, your model is starting with a freshly initialized optimizer.
+Improved AI Model and Columns loaded successfully.
+Crop Recommendation Model loaded successfully.
+Plant Disease Model loaded successfully.
+Maharashtra Agri Dataset loaded (4100 rows).
+Maharashtra Locations loaded (134 locations).
+KrishiRath Intelligence Server (v3) starting on port 5001...
+ * Serving Flask app 'server'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.162:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:46] "OPTIONS /profile HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:46] "OPTIONS /profile HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:46] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:46] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:52] "OPTIONS /login HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:53] "POST /login HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:53] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:53] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:53] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:08:53] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:11] "OPTIONS /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:11] "POST /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:11] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:12] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:12] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:14] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:14] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:14] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:14] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:19] "GET /location-profile?lat=18.516666666666666&lon=73.91666666666667 HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:09:23] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:09:24] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:25] "OPTIONS /predict-crop HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:25] "POST /predict-crop HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:27] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:28] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:36] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:36] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:36] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:36] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:43] "OPTIONS /predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:43] "POST /predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:47] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:09:47] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:06] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:07] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:10:23] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:10:24] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:28] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:28] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:28] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:10:53] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:10:53] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:10:58] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:11:01] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:11:01] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:11:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:11:27] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:11:31] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:11:31] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:12:01] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:12:01] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:12:31] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:12:32] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:13:01] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:13:02] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:13:31] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:13:32] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:14:01] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:14:02] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:15:05] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:15:05] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:16:33] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:16:33] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:50] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:51] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:53] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:53] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:54] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:54] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:57] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:17:57] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:18:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:18:27] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:18:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:18:58] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:19:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:19:28] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:19:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:19:58] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:20:27] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:20:28] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:20:57] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:20:57] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:21:28] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:21:29] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:21:59] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:21:59] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:22:30] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:22:30] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:23:01] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:23:01] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:23:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:23:32] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:24:03] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:24:03] "GET /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:24:33] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:24:33] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:03] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:03] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:25:17] "OPTIONS /profile HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:25:17] "OPTIONS /profile HTTP/1.1" 200 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:25:17] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
+INFO:werkzeug:192.168.1.127 - - [17/Mar/2026 17:25:17] "[31m[1mGET /profile HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:25] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:25] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:25] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:25] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:25:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:09] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:13] "GET /location-profile?lat=19.197343476013977&lon=73.1079043675208 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:28] "OPTIONS /predict-crop HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:29] "POST /predict-crop HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:35] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:35] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:35] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:35] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "GET /locations HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:26:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:08] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:08] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:08] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:08] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:25] "OPTIONS /predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:25] "POST /predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:38] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:27:38] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:08] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:08] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:12] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:12] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:32] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:32] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:28:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:02] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:02] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:16] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:16] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:32] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:29:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:02] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:02] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:16] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:16] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:32] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:46] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:30:46] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:02] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:02] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:06] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:06] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:32] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:32] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:31:36] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:06] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:06] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:36] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:36] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:55] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:32:55] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:33:06] "OPTIONS /notifications HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Mar/2026 17:33:06] "[31m[1mGET /notifications HTTP/1.1[0m" 401 -

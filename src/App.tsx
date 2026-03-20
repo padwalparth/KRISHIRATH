@@ -15,6 +15,7 @@ import Payment from "./pages/Payment";
 import AdminPanel from "./pages/AdminPanel";
 import CropPrediction from "./pages/CropPrediction";
 import PlantDisease from "./pages/PlantDisease";
+import FarmerSchemes from "./pages/FarmerSchemes";
 import ContactSupport from "./pages/ContactSupport";
 import NotFound from "./pages/NotFound";
 import { Navigate } from "react-router-dom";
@@ -87,6 +88,14 @@ const App = () => (
             element={
               <ProtectedRoute requiredRole="farmer">
                 <PlantDisease />
+              </ProtectedRoute>
+            } 
+          />
+          <Route 
+            path="/schemes" 
+            element={
+              <ProtectedRoute requiredRole="farmer">
+                <FarmerSchemes />
               </ProtectedRoute>
             } 
           />
